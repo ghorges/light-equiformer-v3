@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, checkpoints, or split manifests, please cite the accompanying article."
+title: "Millisecond-scale universal equivariant interatomic potentials via algebraic kernel fusion and iterative active multi-order knowledge distillation"
+type: software
+license: MIT
+repository-code: "https://github.com/ghorges/light-equiformer-v3"
+authors:
+  - family-names: Ma
+    given-names: Yicheng
+    affiliation: "School of Electronic Information (School of Artificial Intelligence), Northwest University, Xi'an 710127, China"
+    email: mayichenga@gmail.com
+  - family-names: Gao
+    given-names: Yimeng
+    affiliation: "School of Electronic Information (School of Artificial Intelligence), Northwest University, Xi'an 710127, China"
+  - family-names: Li
+    given-names: Wenyuan
+    affiliation: "School of Electronic Information (School of Artificial Intelligence), Northwest University, Xi'an 710127, China"
+  - family-names: Zhang
+    given-names: Chenxi
+    affiliation: "School of Electronic Information (School of Artificial Intelligence), Northwest University, Xi'an 710127, China"

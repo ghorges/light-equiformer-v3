@@ -1,0 +1,46 @@
+preset: small_gate
+checkpoint: checkpoints/light_eqv3_small_gate_20k_kd.pt
+
+architecture:
+  max_radius: 5.0
+  max_neighbors: 32
+  layer_cutoffs: [4.5, 5.0, 5.0]
+  num_layers: 3
+  num_channels: 96
+  attn_hidden_channels: 32
+  num_heads: 4
+  attn_alpha_channels: 32
+  attn_value_channels: 16
+  ffn_hidden_channels: 192
+  edge_channels: 64
+  lmax: 2
+  mmax: 2
+  attn_activation: gate
+  ffn_activation: gate
+  use_grid_mlp: false
+  norm_type: fast_rms_norm
+  use_add_merge: true
+  radial_rank_ratio: 0.5
+  so2_rank_ratio: 0.75
+  use_path_gates: true
+  use_pair_residual: true
+  use_fast_so3: true
+
+training:
+  mode: kd_full
+  train_index: manifests/mptrj_strat20k.npz
+  val_index: manifests/mptrj_val1k.npz
+  epochs: 15
+  lr: 8.0e-4
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-3
+  bf16: true
+
+distillation_loss:
+  w_energy: 10.0
+  w_force: 30.0
+  w_stress: 100.0
+  kd_output_alpha: 0.5
+  w_feat: 0.5
+  feat_l_weights: [1.0, 0.5, 0.25]
+  w_path_l1: 0.05
