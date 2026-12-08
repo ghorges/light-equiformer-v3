@@ -170,7 +170,7 @@ stress_voigt = atoms.get_stress()
        --out-dir runs/stage3_active_round1
    ```
 
-6. **Evaluate `10,273`-frame `MPtrj` test accuracy, single-GPU latency, and solid-state physics benchmarks**:
+6. **Evaluate `10,268`-frame `MPtrj` test accuracy (`test-00000-of-00001.parquet`), single-GPU latency, and solid-state physics benchmarks**:
    ```bash
    python scripts/eval_mptrj_test.py \
        --mptrj-dir data/mptrj_parquet \
